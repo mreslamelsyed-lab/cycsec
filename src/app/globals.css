@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #050B08;
+  --bg-secondary: #09140E;
+  --bg-card: #0D1B13;
+  --bg-elevated: #11251A;
+  --green-primary: #00A86B;
+  --green-secondary: #087F50;
+  --green-subtle: #174D35;
+  --fg-main: #F4F7F5;
+  --fg-secondary: #A8B7AD;
+  --fg-muted: #718278;
+  --border: #1B3024;
+}
+
+html, body {
+  background-color: var(--bg-primary);
+  color: var(--fg-main);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid #00A86B;
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for dark green theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050B08;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B3024;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #087F50;
+}
+
+/* Blinking emerald-green cursor for the typing animation */
+.typing-cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1em;
+  margin-left: 1px;
+  vertical-align: text-bottom;
+  background-color: #00A86B;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
